@@ -110,11 +110,15 @@ function shortcode_acudit()
 	}
 	add_shortcode("acudit", "shortcode_acudit");
 
+	function add_message_admin() {
+		echo "Under these stares annd moon we are welcoming you, Stranger";
+	}
+	add_action('admin_notices', 'add_message_admin');
 
-
-
-
-
+	function modify_longitude_extract() {
+		return 21;
+	}
+	add_filter('excerpt_length', 'modify_longitude_extract');
 
 endif;
 add_action( 'after_setup_theme', 'twentytwentyfive_post_format_setup' );
