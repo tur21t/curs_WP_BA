@@ -1,0 +1,24 @@
+/* = Settings Screen
+=============================================*/
+
+.fp-link-footer {
+	-webkit-text-decoration: none;
+	-webkit-text-decoration: none;
+	text-decoration: none;
+	margin-left: 5px;
+	margin-right: 5px;
+}
+
+.fp-link-footer:hover {
+		-webkit-text-decoration: underline;
+		-webkit-text-decoration: underline;
+		text-decoration: underline;
+	}
+
+.fp-link-footer:hover span {
+			-webkit-text-decoration: none;
+			-webkit-text-decoration: none;
+			text-decoration: none;
+		}
+
+
