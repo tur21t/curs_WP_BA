@@ -1,0 +1,60 @@
+.wpcv-public {
+	max-width: 640px;
+	margin: 0 auto;
+}
+
+.wpcv-form label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.wpcv-form input,
+.wpcv-form textarea {
+	width: 100%;
+	padding: 8px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+.wpcv-btn {
+	background: #2271b1;
+	color: #fff;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.wpcv-btn:hover {
+	background: #135e96;
+}
+
+.wpcv-notice {
+	padding: 10px 14px;
+	border-radius: 4px;
+	margin-bottom: 16px;
+	background: #ecf7ed;
+	color: #2e7d32;
+}
+
+.wpcv-notice.wpcv-notice--error {
+	background: #fdecea;
+	color: #c62828;
+}
+
+.wpcv-mensaje {
+	border-left: 3px solid #2271b1;
+	padding: 12px 16px;
+	margin-bottom: 16px;
+	background: #f9f9f9;
+}
+
+.wpcv-mensaje header {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 8px;
+	font-size: 14px;
+	color: #666;
+}

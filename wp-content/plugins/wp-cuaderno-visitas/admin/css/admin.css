@@ -1,0 +1,30 @@
+.wpcv-admin .wpcv-estado {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.wpcv-admin .wpcv-estado--pendiente {
+	background: #fcf9e8;
+	color: #8a6d3b;
+}
+
+.wpcv-admin .wpcv-estado--aprobado {
+	background: #ecf7ed;
+	color: #2e7d32;
+}
+
+.wpcv-admin .wpcv-estado--rechazado {
+	background: #fdecea;
+	color: #c62828;
+}
+
+.wpcv-admin .wpcv-acciones a {
+	margin-right: 8px;
+}
+
+.wpcv-admin .wpcv-eliminar {
+	color: #b32d2e;
+}
